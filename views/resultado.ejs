@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resultado da Calculadora</title>
+</head>
+<body>
+  <h1>Resultado</h1>
+
+  <% if (dados.erro) { %>
+    <p style="color: red;"><strong>Erro:</strong> <%= dados.erro %></p>
+  <% } else { %>
+    <p><strong>Conta:</strong> <%= dados.num1 %> <%= dados.simbolo %> <%= dados.num2 %></p>
+    <p><strong>Resultado:</strong> <%= dados.resultado %></p>
+  <% } %>
+
+  <br />
+  <a href="/">Fazer outra conta</a>
+</body>
+</html>
